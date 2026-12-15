@@ -9,9 +9,14 @@ My main interests are **electronic circuits and embedded systems**. I like to fo
 
 ## Engineering and software
 
-- **Embedded programming** · I'm interested in using `C` and `C++` to read sensors, control peripherals, and meet timing constraints on microcontrollers.
-- **Testing and analysis** · I'm exploring how `Python` can help automate tests, analyze measurements, and plot a circuit's response over time.
-- **Web development** · I build interactive applications with `Angular` and `TypeScript`. I also work with `JavaScript`, `HTML`, and `CSS`.
+<p align="center">
+  <img src="./assets/tech/programming.svg" alt="C, C++, Python, JavaScript">
+  <img src="./assets/tech/web.svg" alt="TypeScript, Angular, HTML5, CSS3">
+</p>
+
+- **Embedded programming** · I'm interested in using C and C++ to read sensors, control peripherals, and meet timing constraints on microcontrollers.
+- **Testing and analysis** · I'm exploring how Python can help automate tests, analyze measurements, and plot a circuit's response over time.
+- **Web development** · I build interactive applications with Angular and TypeScript. I also work with JavaScript, HTML, and CSS.
 
 ## Selected projects
 
