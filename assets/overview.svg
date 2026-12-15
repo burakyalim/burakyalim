@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="398" height="184" viewBox="0 0 398 184" role="img" aria-labelledby="title desc">
   <title id="title">Public profile</title>
-  <desc id="desc">Public repositories 8. Followers 43. Angular projects 4. Angular components 18</desc>
+  <desc id="desc">Public repositories 9. Followers 43. Angular projects 4. Angular components 18</desc>
   <rect x=".5" y=".5" width="397" height="183" rx="14" fill="#0b2034" stroke="#224157"/>
   <g fill="#f4f8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <g transform="translate(21 16)" fill="none" stroke="#65e0cf" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M1 11h4l3-8 4 15 3-9h5"/></g>
     <text x="53" y="32" font-size="17" font-weight="600">Public profile</text>
     <path stroke="#27445b" d="M21 48H377"/>
     <path d="M198 63v105" stroke="#27445b"/>
-    <text x="22" y="86" font-size="27" font-weight="700">8</text>
+    <text x="22" y="86" font-size="27" font-weight="700">9</text>
     <text x="22" y="105" font-size="14" fill="#bfd3e2">Public repositories</text>
     <text x="220" y="86" font-size="27" font-weight="700">43</text>
     <text x="220" y="105" font-size="14" fill="#bfd3e2">Followers</text>

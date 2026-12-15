@@ -21,6 +21,9 @@ My main interests are **electronic circuits and embedded systems**. I like to fo
 
 ## Selected projects
 
+**[Luma](https://github.com/burakyalim/python-calculator)** · Python and PySide6\
+I built a desktop toolkit for calculations and lab work. It combines a scientific calculator, a unit converter, and [interactive circuit diagrams](https://github.com/burakyalim/python-calculator/blob/main/assets/electronics.png) with timers, world clocks, and a notebook.
+
 **[Tic-Tac-Toe](https://github.com/burakyalim/Angular-TicTacToe)** · [Play online ↗](https://burakyalim.github.io/Angular-TicTacToe/)\
 Play against a friend on the same device or challenge the computer. I implemented [minimax](https://github.com/burakyalim/Angular-TicTacToe/blob/a1f21688ff31f754f9ba9a849ae93f26cca9008a/src/app/one/one.component.ts#L137-L164) so the computer can evaluate future positions before choosing a move.
 
