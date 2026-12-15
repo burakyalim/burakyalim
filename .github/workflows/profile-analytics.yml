@@ -1,0 +1,41 @@
+name: Refresh profile analytics
+
+on:
+  schedule:
+    - cron: '17 4 * * 1' # Mondays at 07:17 in Türkiye
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-analytics.yml
+      - scripts/profile_analytics.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'burakyalim/burakyalim' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public GitHub data and render the two cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/profile_analytics.py
+      - name: Publish changed graphics only
+        run: |
+          git add -- assets/overview.svg assets/languages.svg
+          if git diff --cached --quiet; then
+            echo 'The published figures are up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub profile analytics'
+          git push origin HEAD:main

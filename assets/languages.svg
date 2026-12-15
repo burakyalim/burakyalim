@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="184" viewBox="0 0 398 184" role="img" aria-labelledby="title desc">
+  <title id="title">Angular source code</title>
+  <desc id="desc">TypeScript 42.1%, HTML 29.7%, CSS 28.2% by file size.</desc>
+  <rect x=".5" y=".5" width="397" height="183" rx="14" fill="#0b2034" stroke="#224157"/>
+  <g fill="#f4f8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g transform="translate(21 16)" fill="none" stroke="#65e0cf" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 5-5 5 5 5M14 5l5 5-5 5M12 2l-4 16"/></g>
+    <text x="53" y="32" font-size="17" font-weight="600">Angular source code</text>
+    <path stroke="#27445b" d="M21 48H377"/>
+    <text x="83" y="122" font-size="16" font-weight="600" text-anchor="middle">src/</text>
+    <circle cx="83" cy="116" r="44" fill="none" stroke="#65e0cf" stroke-width="15" stroke-dasharray="116.39469 276.46015" stroke-dashoffset="-0.00000" transform="rotate(-90 83 116)"/>
+    <circle cx="169" cy="85" r="5" fill="#65e0cf"/>
+    <text x="185" y="90" font-size="15" fill="#ddeaf2">TypeScript</text>
+    <text x="374" y="90" font-size="15" font-weight="600" text-anchor="end">42.1%</text>
+    <circle cx="83" cy="116" r="44" fill="none" stroke="#ffb47b" stroke-width="15" stroke-dasharray="82.06676 276.46015" stroke-dashoffset="-116.39469" transform="rotate(-90 83 116)"/>
+    <circle cx="169" cy="116" r="5" fill="#ffb47b"/>
+    <text x="185" y="121" font-size="15" fill="#ddeaf2">HTML</text>
+    <text x="374" y="121" font-size="15" font-weight="600" text-anchor="end">29.7%</text>
+    <circle cx="83" cy="116" r="44" fill="none" stroke="#91baff" stroke-width="15" stroke-dasharray="77.99871 276.46015" stroke-dashoffset="-198.46144" transform="rotate(-90 83 116)"/>
+    <circle cx="169" cy="147" r="5" fill="#91baff"/>
+    <text x="185" y="152" font-size="15" fill="#ddeaf2">CSS</text>
+    <text x="374" y="152" font-size="15" font-weight="600" text-anchor="end">28.2%</text>
+  </g>
+</svg>
