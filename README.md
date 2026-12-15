@@ -1,6 +1,7 @@
 <p align="center">
-  <img width="68.5%" src="./assets/antalya.svg" alt="Burak Yalım — Antalya, Türkiye">
-  <a href="https://github.com/burakyalim/mypictures/blob/master/hello.gif"><img width="29.75%" src="https://raw.githubusercontent.com/burakyalim/mypictures/master/hello.gif" alt="Hello there!"></a>
+  <a href="https://github.com/burakyalim/mypictures/blob/master/hello.gif">
+    <img src="https://raw.githubusercontent.com/burakyalim/mypictures/master/hello.gif" width="480" alt="Hello there!">
+  </a>
 </p>
 
 I'm **Burak Yalım**, an electrical and electronics engineer based in Antalya, Türkiye. I earned my degree at **Pamukkale University**.
